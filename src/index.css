@@ -1,0 +1,89 @@
+@import 'tailwindcss';
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Circular Bold;
+  src: url(fonts/CircularXXWeb-Bold.Dj6Bhtsi.woff);
+}
+
+@font-face {
+  font-family: Circular Medium;
+  src: url(fonts/CircularXXWeb-Medium.2Zw05RUO.woff);
+}
+
+@font-face {
+  font-family: Circular Book;
+  src: url(fonts/CircularXXWeb-Book.4lOySlzN.woff);
+}
+
+@font-face {
+  font-family: Circular Regular;
+  src: url(fonts/CircularXXWeb-Regular.BbpVhdr0.woff);
+}
+
+@theme {
+  --yellow-primary: #fee456;
+  --gray-primary: #717171;
+  --black-primary: #222;
+  --red-primary: #d8573e;
+  --beige-primary: #faf8f0;
+}
+
+
+@utility flex-center {
+  @apply flex justify-center items-center;
+}
+
+@utility bg-yellow-primary {
+  background: var(--yellow-primary);
+}
+
+
+
+
+@layer base {
+  h2{
+    font-size: 4em;
+    font-family: Circular Bold
+  }
+  h1{
+    font-size: 6em;
+    font-family: Circular Bold
+  }
+  p{
+    font-size: 1.5em;
+    font-family: Circular Regular;
+  }
+  a, button {
+    font-size: 1em;
+    font-family: Circular Medium;
+  }
+}
+
+@layer components {
+  .subtitle {
+    color: var(--gray-primary);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  
+  .btn {
+    border-radius: 2.5em;
+    padding: 8px 16px !important;
+  }
+  
+  .cr-bold {font-family: Circular Bold};
+  .cr-medium {font-family: Circular Medium;}
+  .cr-book {font-family: Circular Book;}
+}
+
+
+nav {
+  padding: 1em 5vw;
+}
